@@ -1,0 +1,335 @@
+MFX90 - SCHEDA D'ASCOLTO A/B (ROM / motore integrato)
+=====================================================
+
+Scopo: confrontare a orecchio la modalita' ROM (A, firmware originale emulato) con il motore
+integrato di MFX90 (B) sugli stessi 30 programmi di fabbrica. Le misure dicono che sono molto
+vicini; serve sapere se all'ascolto si sente qualcosa di diverso, e dove.
+
+Preparazione
+------------
+1. Carla (o altro host) con MFX90 su una traccia; ROM caricata: ingranaggio > ROM MODE > ON
+   (LED "ROM" acceso sotto il logo).
+2. Ingranaggio > CONVERTERS: VINTAGE (la ROM suona sempre cosi'; il confronto vale solo in VINTAGE).
+3. Ingranaggio > A/B LISTENING: "A: ROM" / "B: BUILT-IN". Il cambio e' istantaneo (20 ms) e
+   resta sullo stesso programma. Si puo' anche assegnare il parametro host "A/B ENGINE" a un
+   tasto o a un controller. Il LED "ROM" e' acceso quando si sente A.
+4. I programmi si scelgono dal pannello (MEMORY su/giu' + RECALL): in modalita' ROM comanda il
+   firmware, B lo segue da solo, comprese le modifiche ai parametri.
+5. Livello d'ingresso: picchi intorno a -12 dBFS (l'indicatore INPUT non deve arrivare in rosso).
+
+Materiale (lo stesso per A e per B)
+-----------------------------------
+- voce parlata o cantata, chitarra pulita, batteria o loop percussivo, un pad sostenuto;
+- per GATE / COMPRESSOR / TRIGGERED PAN / REVERB & GATE: colpi isolati (rullante, cassa) con pause;
+- per PITCH: una nota tenuta e una melodia lenta.
+
+Come ascoltare
+--------------
+- almeno 20 secondi per motore prima di decidere; poi alternare A/B piu' volte;
+- i programmi con LFO lenti (SYMPHONIC ~17 s, TREMOLO) cambiano timbro nel tempo: ascoltare
+  un ciclo intero;
+- se possibile ascolto "alla cieca": un'altra persona commuta senza dire quale e' quale;
+- segnare una crocetta per riga; "uguale" e' la risposta attesa, quindi conta molto segnare
+  bene le differenze anche piccole, con una nota a parole.
+
+Tester: ____________________   Data: ___________   Cuffie / monitor: ____________________
+
+--------------------------------------------------------------------------------------------
+01  REV 1 HALL
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Coda (durata):    [ ] A piu' lunga   [ ] uguale   [ ] B piu' lunga
+    Densita' / grana: [ ] A piu' liscia  [ ] uguale   [ ] B piu' liscia
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+02  REV 2 ROOM
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Coda (durata):    [ ] A piu' lunga   [ ] uguale   [ ] B piu' lunga
+    Densita' / grana: [ ] A piu' liscia  [ ] uguale   [ ] B piu' liscia
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+03  REV 3 VOCAL
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Coda (durata):    [ ] A piu' lunga   [ ] uguale   [ ] B piu' lunga
+    Densita' / grana: [ ] A piu' liscia  [ ] uguale   [ ] B piu' liscia
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+04  REV 4 PLATE
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Coda (durata):    [ ] A piu' lunga   [ ] uguale   [ ] B piu' lunga
+    Densita' / grana: [ ] A piu' liscia  [ ] uguale   [ ] B piu' liscia
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+05  EARLY REF. 1
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Coda (durata):    [ ] A piu' lunga   [ ] uguale   [ ] B piu' lunga
+    Densita' / grana: [ ] A piu' liscia  [ ] uguale   [ ] B piu' liscia
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+06  EARLY REF. 2
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Coda (durata):    [ ] A piu' lunga   [ ] uguale   [ ] B piu' lunga
+    Densita' / grana: [ ] A piu' liscia  [ ] uguale   [ ] B piu' liscia
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+07  DELAY L,R
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Ripetizioni:      [ ] A di piu'      [ ] uguali   [ ] B di piu'
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+08  STEREO ECHO
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Ripetizioni:      [ ] A di piu'      [ ] uguali   [ ] B di piu'
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+09  STEREO FLANGE A
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Velocita' del movimento: [ ] A piu' veloce [ ] uguale [ ] B piu' veloce
+    Ampiezza del movimento:  [ ] A piu' ampio  [ ] uguale [ ] B piu' ampio
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+10  STEREO FLANGE B
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Velocita' del movimento: [ ] A piu' veloce [ ] uguale [ ] B piu' veloce
+    Ampiezza del movimento:  [ ] A piu' ampio  [ ] uguale [ ] B piu' ampio
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+11  CHORUS A
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Velocita' del movimento: [ ] A piu' veloce [ ] uguale [ ] B piu' veloce
+    Ampiezza del movimento:  [ ] A piu' ampio  [ ] uguale [ ] B piu' ampio
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+12  CHORUS B
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Velocita' del movimento: [ ] A piu' veloce [ ] uguale [ ] B piu' veloce
+    Ampiezza del movimento:  [ ] A piu' ampio  [ ] uguale [ ] B piu' ampio
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+13  STEREO PHASING
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Velocita' del movimento: [ ] A piu' veloce [ ] uguale [ ] B piu' veloce
+    Ampiezza del movimento:  [ ] A piu' ampio  [ ] uguale [ ] B piu' ampio
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+14  TREMOLO
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Velocita' del movimento: [ ] A piu' veloce [ ] uguale [ ] B piu' veloce
+    Ampiezza del movimento:  [ ] A piu' ampio  [ ] uguale [ ] B piu' ampio
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+15  SYMPHONIC
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Velocita' del movimento: [ ] A piu' veloce [ ] uguale [ ] B piu' veloce
+    Ampiezza del movimento:  [ ] A piu' ampio  [ ] uguale [ ] B piu' ampio
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+16  GATE REVERB
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Apertura / chiusura: [ ] A piu' brusca [ ] uguale [ ] B piu' brusca
+    Durata del gate:     [ ] A piu' lungo  [ ] uguale [ ] B piu' lungo
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+17  REVERSE GATE
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Apertura / chiusura: [ ] A piu' brusca [ ] uguale [ ] B piu' brusca
+    Durata del gate:     [ ] A piu' lungo  [ ] uguale [ ] B piu' lungo
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+18  ADR-NOISE GATE
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Attacco:          [ ] A piu' rapido  [ ] uguale   [ ] B piu' rapido
+    Rilascio:         [ ] A piu' lungo   [ ] uguale   [ ] B piu' lungo
+    Scatta quando deve: [ ] si' in entrambi [ ] no in A [ ] no in B
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+19  COMPRESSOR
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Attacco:          [ ] A piu' rapido  [ ] uguale   [ ] B piu' rapido
+    Rilascio:         [ ] A piu' lungo   [ ] uguale   [ ] B piu' lungo
+    Scatta quando deve: [ ] si' in entrambi [ ] no in A [ ] no in B
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+20  REVERB & GATE
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Apertura / chiusura: [ ] A piu' brusca [ ] uguale [ ] B piu' brusca
+    Durata del gate:     [ ] A piu' lungo  [ ] uguale [ ] B piu' lungo
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+21  PITCH CHANGE A
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Tremolio / vibrato del pitch: [ ] piu' in A [ ] uguale [ ] piu' in B
+    Intonazione:      [ ] uguale         [ ] diversa (annotare)
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+22  PITCH CHANGE B
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Tremolio / vibrato del pitch: [ ] piu' in A [ ] uguale [ ] piu' in B
+    Intonazione:      [ ] uguale         [ ] diversa (annotare)
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+23  PITCH CHANGE C
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Tremolio / vibrato del pitch: [ ] piu' in A [ ] uguale [ ] piu' in B
+    Intonazione:      [ ] uguale         [ ] diversa (annotare)
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+24  PITCH CHANGE D
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Tremolio / vibrato del pitch: [ ] piu' in A [ ] uguale [ ] piu' in B
+    Intonazione:      [ ] uguale         [ ] diversa (annotare)
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+25  FREEZE A
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    (solo A) Riproduzione:  [ ] regolare [ ] livello basso [ ] si interrompe [ ] altro
+    (B non riproduce FREEZE nel confronto: ascoltare solo A e annotare)
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+26  FREEZE B
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    (solo A) Riproduzione:  [ ] regolare [ ] livello basso [ ] si interrompe [ ] altro
+    (B non riproduce FREEZE nel confronto: ascoltare solo A e annotare)
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+27  AUTO PAN
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Velocita' del movimento: [ ] A piu' veloce [ ] uguale [ ] B piu' veloce
+    Ampiezza del movimento:  [ ] A piu' ampio  [ ] uguale [ ] B piu' ampio
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+28  TRIGGERED PAN
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Attacco:          [ ] A piu' rapido  [ ] uguale   [ ] B piu' rapido
+    Rilascio:         [ ] A piu' lungo   [ ] uguale   [ ] B piu' lungo
+    Scatta quando deve: [ ] si' in entrambi [ ] no in A [ ] no in B
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+29  DELAY VIBRATO
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Velocita' del movimento: [ ] A piu' veloce [ ] uguale [ ] B piu' veloce
+    Ampiezza del movimento:  [ ] A piu' ampio  [ ] uguale [ ] B piu' ampio
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+30  PARAMETRIC EQ
+    Livello:          [ ] A piu' forte   [ ] uguali   [ ] B piu' forte
+    Colore:           [ ] B piu' cupo    [ ] uguale   [ ] B piu' brillante
+    Click / rumori:   [ ] nessuno        [ ] in A     [ ] in B     [ ] in entrambi
+    Differenza piu' evidente / note: ________________________________________________
+    Giudizio:  [ ] indistinguibili   [ ] lieve differenza   [ ] differenza chiara
+
+--------------------------------------------------------------------------------------------
+Note generali (programmi da riascoltare, impressioni d'insieme):
+____________________________________________________________________________________________
+____________________________________________________________________________________________

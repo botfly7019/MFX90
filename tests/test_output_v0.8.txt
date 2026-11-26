@@ -1,0 +1,476 @@
+
+=== 44100 Hz VINTAGE  latency 26 samples ===
+ 1 REV 1 HALL       peak  0.363 rms  0.04804 ok
+ 2 REV 2 ROOM       peak  0.353 rms  0.04392 ok
+ 3 REV 3 VOCAL      peak  0.335 rms  0.04472 ok
+ 4 REV 4 PLATE      peak  0.430 rms  0.05164 ok
+ 5 EARLY REF. 1     peak  0.358 rms  0.03241 ok
+ 6 EARLY REF. 2     peak  0.307 rms  0.03323 ok
+ 7 DELAY L,R        peak  0.694 rms  0.06852 ok
+ 8 STEREO ECHO      peak  0.695 rms  0.08049 ok
+ 9 STEREO FLANGE A  peak  0.670 rms  0.05892 ok
+10 STEREO FLANGE B  peak  0.661 rms  0.06000 ok
+11 CHORUS A         peak  0.974 rms  0.06820 ok
+12 CHORUS B         peak  0.782 rms  0.06391 ok
+13 STEREO PHASING   peak  0.827 rms  0.06782 ok
+14 TREMOLO          peak  1.252 rms  0.07551 ok
+15 SYMPHONIC        peak  0.808 rms  0.06399 ok
+16 GATE REVERB      peak  0.474 rms  0.02709 ok
+17 REVERSE GATE     peak  0.248 rms  0.02232 ok
+18 ADR-NOISE GATE   peak  0.715 rms  0.06799 ok
+19 COMPRESSOR       peak  0.702 rms  0.06798 ok
+20 REVERB & GATE    peak  0.380 rms  0.04652 ok
+21 PITCH CHANGE A   peak  0.717 rms  0.06389 ok
+22 PITCH CHANGE B   peak  0.543 rms  0.04494 ok
+23 PITCH CHANGE C   peak  0.530 rms  0.04433 ok
+24 PITCH CHANGE D   peak  0.565 rms  0.05070 ok
+25 FREEZE A         peak  0.629 rms  0.00000 ok
+26 FREEZE B         peak  0.629 rms  0.00000 ok
+27 AUTO PAN         peak  1.122 rms  0.07426 ok
+28 TRIGGERED PAN    peak  0.606 rms  0.04030 ok
+29 DELAY VIBRATO    peak  0.618 rms  0.05573 ok
+30 PARAMETRIC EQ    peak  0.713 rms  0.06383 ok
+
+=== 44100 Hz HI-FI  latency 0 samples ===
+ 1 REV 1 HALL       peak  0.428 rms  0.05925 ok
+ 2 REV 2 ROOM       peak  0.380 rms  0.05270 ok
+ 3 REV 3 VOCAL      peak  0.401 rms  0.05254 ok
+ 4 REV 4 PLATE      peak  0.537 rms  0.06347 ok
+ 5 EARLY REF. 1     peak  0.438 rms  0.04527 ok
+ 6 EARLY REF. 2     peak  0.437 rms  0.04638 ok
+ 7 DELAY L,R        peak  0.557 rms  0.09496 ok
+ 8 STEREO ECHO      peak  0.605 rms  0.10127 ok
+ 9 STEREO FLANGE A  peak  0.622 rms  0.06987 ok
+10 STEREO FLANGE B  peak  0.615 rms  0.07024 ok
+11 CHORUS A         peak  0.871 rms  0.08153 ok
+12 CHORUS B         peak  0.739 rms  0.07543 ok
+13 STEREO PHASING   peak  0.750 rms  0.07516 ok
+14 TREMOLO          peak  1.035 rms  0.08946 ok
+15 SYMPHONIC        peak  0.759 rms  0.07583 ok
+16 GATE REVERB      peak  0.549 rms  0.02907 ok
+17 REVERSE GATE     peak  0.338 rms  0.03111 ok
+18 ADR-NOISE GATE   peak  0.496 rms  0.09996 ok
+19 COMPRESSOR       peak  0.496 rms  0.09996 ok
+20 REVERB & GATE    peak  0.732 rms  0.06508 ok
+21 PITCH CHANGE A   peak  0.498 rms  0.06667 ok
+22 PITCH CHANGE B   peak  0.625 rms  0.06052 ok
+23 PITCH CHANGE C   peak  0.493 rms  0.05955 ok
+24 PITCH CHANGE D   peak  0.395 rms  0.05293 ok
+25 FREEZE A         peak  0.500 rms  0.00000 ok
+26 FREEZE B         peak  0.500 rms  0.00000 ok
+27 AUTO PAN         peak  0.813 rms  0.08911 ok
+28 TRIGGERED PAN    peak  0.495 rms  0.05931 ok
+29 DELAY VIBRATO    peak  0.486 rms  0.06619 ok
+30 PARAMETRIC EQ    peak  0.585 rms  0.07673 ok
+
+=== 48000 Hz VINTAGE  latency 27 samples ===
+ 1 REV 1 HALL       peak  0.351 rms  0.04623 ok
+ 2 REV 2 ROOM       peak  0.300 rms  0.04177 ok
+ 3 REV 3 VOCAL      peak  0.314 rms  0.04308 ok
+ 4 REV 4 PLATE      peak  0.442 rms  0.04943 ok
+ 5 EARLY REF. 1     peak  0.308 rms  0.03093 ok
+ 6 EARLY REF. 2     peak  0.308 rms  0.03172 ok
+ 7 DELAY L,R        peak  0.665 rms  0.06576 ok
+ 8 STEREO ECHO      peak  0.659 rms  0.07715 ok
+ 9 STEREO FLANGE A  peak  0.745 rms  0.05653 ok
+10 STEREO FLANGE B  peak  0.664 rms  0.05752 ok
+11 CHORUS A         peak  0.891 rms  0.06595 ok
+12 CHORUS B         peak  0.814 rms  0.06162 ok
+13 STEREO PHASING   peak  0.805 rms  0.06541 ok
+14 TREMOLO          peak  1.220 rms  0.07155 ok
+15 SYMPHONIC        peak  0.791 rms  0.06146 ok
+16 GATE REVERB      peak  0.501 rms  0.02594 ok
+17 REVERSE GATE     peak  0.224 rms  0.02155 ok
+18 ADR-NOISE GATE   peak  0.656 rms  0.06524 ok
+19 COMPRESSOR       peak  0.656 rms  0.06524 ok
+20 REVERB & GATE    peak  0.381 rms  0.04479 ok
+21 PITCH CHANGE A   peak  0.684 rms  0.06131 ok
+22 PITCH CHANGE B   peak  0.562 rms  0.04325 ok
+23 PITCH CHANGE C   peak  0.527 rms  0.04244 ok
+24 PITCH CHANGE D   peak  0.543 rms  0.04868 ok
+25 FREEZE A         peak  0.604 rms  0.00000 ok
+26 FREEZE B         peak  0.617 rms  0.00000 ok
+27 AUTO PAN         peak  1.000 rms  0.07121 ok
+28 TRIGGERED PAN    peak  0.589 rms  0.03860 ok
+29 DELAY VIBRATO    peak  0.595 rms  0.05338 ok
+30 PARAMETRIC EQ    peak  0.665 rms  0.06126 ok
+
+=== 48000 Hz HI-FI  latency 0 samples ===
+ 1 REV 1 HALL       peak  0.488 rms  0.05957 ok
+ 2 REV 2 ROOM       peak  0.421 rms  0.05224 ok
+ 3 REV 3 VOCAL      peak  0.418 rms  0.05473 ok
+ 4 REV 4 PLATE      peak  0.591 rms  0.06633 ok
+ 5 EARLY REF. 1     peak  0.428 rms  0.04429 ok
+ 6 EARLY REF. 2     peak  0.446 rms  0.04540 ok
+ 7 DELAY L,R        peak  0.525 rms  0.09977 ok
+ 8 STEREO ECHO      peak  0.600 rms  0.11355 ok
+ 9 STEREO FLANGE A  peak  0.646 rms  0.07484 ok
+10 STEREO FLANGE B  peak  0.654 rms  0.07636 ok
+11 CHORUS A         peak  0.908 rms  0.08809 ok
+12 CHORUS B         peak  0.763 rms  0.08141 ok
+13 STEREO PHASING   peak  0.734 rms  0.08250 ok
+14 TREMOLO          peak  1.033 rms  0.09463 ok
+15 SYMPHONIC        peak  0.986 rms  0.08091 ok
+16 GATE REVERB      peak  0.526 rms  0.02817 ok
+17 REVERSE GATE     peak  0.342 rms  0.03178 ok
+18 ADR-NOISE GATE   peak  0.496 rms  0.10011 ok
+19 COMPRESSOR       peak  0.496 rms  0.10011 ok
+20 REVERB & GATE    peak  0.607 rms  0.06539 ok
+21 PITCH CHANGE A   peak  0.498 rms  0.07665 ok
+22 PITCH CHANGE B   peak  0.621 rms  0.06042 ok
+23 PITCH CHANGE C   peak  0.490 rms  0.05952 ok
+24 PITCH CHANGE D   peak  0.395 rms  0.06086 ok
+25 FREEZE A         peak  0.500 rms  0.00000 ok
+26 FREEZE B         peak  0.500 rms  0.00000 ok
+27 AUTO PAN         peak  0.816 rms  0.08966 ok
+28 TRIGGERED PAN    peak  0.495 rms  0.05942 ok
+29 DELAY VIBRATO    peak  0.486 rms  0.07085 ok
+30 PARAMETRIC EQ    peak  0.562 rms  0.08768 ok
+
+=== 96000 Hz VINTAGE  latency 38 samples ===
+ 1 REV 1 HALL       peak  0.276 rms  0.03290 ok
+ 2 REV 2 ROOM       peak  0.244 rms  0.03025 ok
+ 3 REV 3 VOCAL      peak  0.232 rms  0.03071 ok
+ 4 REV 4 PLATE      peak  0.308 rms  0.03479 ok
+ 5 EARLY REF. 1     peak  0.262 rms  0.02210 ok
+ 6 EARLY REF. 2     peak  0.216 rms  0.02271 ok
+ 7 DELAY L,R        peak  0.482 rms  0.04715 ok
+ 8 STEREO ECHO      peak  0.484 rms  0.05522 ok
+ 9 STEREO FLANGE A  peak  0.503 rms  0.03995 ok
+10 STEREO FLANGE B  peak  0.508 rms  0.04067 ok
+11 CHORUS A         peak  0.689 rms  0.04652 ok
+12 CHORUS B         peak  0.588 rms  0.04360 ok
+13 STEREO PHASING   peak  0.572 rms  0.04626 ok
+14 TREMOLO          peak  0.762 rms  0.05100 ok
+15 SYMPHONIC        peak  0.547 rms  0.04386 ok
+16 GATE REVERB      peak  0.204 rms  0.01855 ok
+17 REVERSE GATE     peak  0.164 rms  0.01544 ok
+18 ADR-NOISE GATE   peak  0.482 rms  0.04678 ok
+19 COMPRESSOR       peak  0.482 rms  0.04678 ok
+20 REVERB & GATE    peak  0.304 rms  0.03199 ok
+21 PITCH CHANGE A   peak  0.486 rms  0.04343 ok
+22 PITCH CHANGE B   peak  0.391 rms  0.03105 ok
+23 PITCH CHANGE C   peak  0.419 rms  0.03024 ok
+24 PITCH CHANGE D   peak  0.386 rms  0.03448 ok
+25 FREEZE A         peak  0.417 rms  0.00000 ok
+26 FREEZE B         peak  0.441 rms  0.00000 ok
+27 AUTO PAN         peak  0.780 rms  0.05029 ok
+28 TRIGGERED PAN    peak  0.475 rms  0.02782 ok
+29 DELAY VIBRATO    peak  0.445 rms  0.03811 ok
+30 PARAMETRIC EQ    peak  0.480 rms  0.04343 ok
+
+=== 96000 Hz HI-FI  latency 0 samples ===
+ 1 REV 1 HALL       peak  0.473 rms  0.05638 ok
+ 2 REV 2 ROOM       peak  0.392 rms  0.04891 ok
+ 3 REV 3 VOCAL      peak  0.419 rms  0.05154 ok
+ 4 REV 4 PLATE      peak  0.572 rms  0.06351 ok
+ 5 EARLY REF. 1     peak  0.471 rms  0.04599 ok
+ 6 EARLY REF. 2     peak  0.487 rms  0.04730 ok
+ 7 DELAY L,R        peak  0.546 rms  0.09713 ok
+ 8 STEREO ECHO      peak  0.625 rms  0.10991 ok
+ 9 STEREO FLANGE A  peak  0.623 rms  0.07009 ok
+10 STEREO FLANGE B  peak  0.642 rms  0.07160 ok
+11 CHORUS A         peak  0.900 rms  0.08276 ok
+12 CHORUS B         peak  0.766 rms  0.07732 ok
+13 STEREO PHASING   peak  0.729 rms  0.07803 ok
+14 TREMOLO          peak  1.105 rms  0.08918 ok
+15 SYMPHONIC        peak  0.720 rms  0.07752 ok
+16 GATE REVERB      peak  0.316 rms  0.02157 ok
+17 REVERSE GATE     peak  0.350 rms  0.03113 ok
+18 ADR-NOISE GATE   peak  0.496 rms  0.10038 ok
+19 COMPRESSOR       peak  0.496 rms  0.10038 ok
+20 REVERB & GATE    peak  0.578 rms  0.06330 ok
+21 PITCH CHANGE A   peak  0.498 rms  0.06679 ok
+22 PITCH CHANGE B   peak  0.683 rms  0.06076 ok
+23 PITCH CHANGE C   peak  0.495 rms  0.05926 ok
+24 PITCH CHANGE D   peak  0.395 rms  0.05303 ok
+25 FREEZE A         peak  0.500 rms  0.00000 ok
+26 FREEZE B         peak  0.500 rms  0.00000 ok
+27 AUTO PAN         peak  0.816 rms  0.07663 ok
+28 TRIGGERED PAN    peak  0.496 rms  0.05967 ok
+29 DELAY VIBRATO    peak  0.487 rms  0.06747 ok
+30 PARAMETRIC EQ    peak  0.588 rms  0.07662 ok
+new instance: POWER OFF
+
+=== LCD pages ===
+ 1 [REV 1 HALL      ] [REV TIME= 2.6s  ] [HIGH=  0.6      ] [DELAY=30.0ms    ] [HPF= THRU       ] [LPF=8.0kHz      ]
+ 2 [REV 2 ROOM      ] [REV TIME= 1.5s  ] [HIGH=  0.7      ] [DELAY=20.0ms    ] [HPF= THRU       ] [LPF=8.0kHz      ]
+ 3 [REV 3 VOCAL     ] [REV TIME= 2.4s  ] [HIGH=  0.5      ] [DELAY=45.0ms    ] [HPF= 80Hz       ] [LPF=8.0kHz      ]
+ 4 [REV 4 PLATE     ] [REV TIME= 1.8s  ] [HIGH=  0.7      ] [DELAY=10.0ms    ] [HPF= 40Hz       ] [LPF=10.0kHz     ]
+ 5 [EARLY REF. 1    ] [TYPE= HALL      ] [ROOM SIZE=  2.0 ] [LIVENESS=    5  ] [DELAY=10.0ms    ] [LPF= THRU       ]
+ 6 [EARLY REF. 2    ] [TYPE= HALL      ] [ROOM SIZE=  2.0 ] [LIVENESS=    5  ] [DELAY=10.0ms    ] [LPF= THRU       ]
+ 7 [DELAY L,R       ] [Lch DLY=100.0ms ] [Lch F.B=   0%   ] [Rch DLY=200.0ms ] [Rch F.B=   0%   ] [HIGH=  1.0      ]
+ 8 [STEREO ECHO     ] [Lch DLY=170.0ms ] [Lch F.B= +60%   ] [Rch DLY=178.0ms ] [Rch F.B= +58%   ] [HIGH=  0.9      ]
+ 9 [STEREO FLANGE A ] [MOD FRQ=2.5Hz   ] [MOD DEPTH=  50% ] [MOD DLY=1.2ms   ] [F.B GAIN=  35%  ]
+10 [STEREO FLANGE B ] [MOD FRQ=0.5Hz   ] [MOD DEPTH=  90% ] [MOD DLY=1.0ms   ] [F.B GAIN=  40%  ]
+11 [CHORUS A        ] [MOD FRQ=0.2Hz   ] [DM DEPTH=  50%  ] [AM DEPTH=  40%  ]
+12 [CHORUS B        ] [MOD FRQ=0.6Hz   ] [DM DEPTH=  50%  ] [AM DEPTH=  10%  ]
+13 [STEREO PHASING  ] [MOD FRQ=1.1Hz   ] [MOD DEPTH= 100% ] [MOD DLY=3.0ms   ]
+14 [TREMOLO         ] [MOD FRQ=6.0Hz   ] [MOD DEPTH=  50% ]
+15 [SYMPHONIC       ] [MOD FRQ=0.7Hz   ] [MOD DEPTH=  50% ]
+16 [GATE REVERB     ] [TYPE=RANDOM     ] [ROOM SIZE=  2.0 ] [LIVENESS=    5  ] [DELAY=20.0ms    ] [LPF=6.3kHz      ]
+17 [REVERSE GATE    ] [TYPE=REVERSE    ] [ROOM SIZE=  3.3 ] [LIVENESS=    5  ] [DELAY=25.0ms    ] [LPF= THRU       ]
+18 [ADR-NOISE GATE  ] [TRG LEVEL=   65 ] [TRG DLY= -7ms   ] [TRG MSK=  5ms   ] [ATTACK=  5ms    ] [DECAY=  5ms     ] [DECAY LVL= 100% ] [HOLD= 90ms      ] [RELEASE=  5ms   ] [MIDI TRG=  OFF  ]
+19 [COMPRESSOR      ] [TRG LEVEL=   89 ] [TRG DLY=-25ms   ] [TRG MSK=420ms   ] [ATTACK= 22ms    ] [HOLD= 28ms      ] [HOLD LEVEL=   1%] [RELEASE=525ms   ] [MIDI TRG=  OFF  ]
+20 [REVERB & GATE   ] [REV TIME= 2.0s  ] [HIGH=  0.6      ] [DELAY=10.0ms    ] [HPF= THRU       ] [LPF= THRU       ] [TRG LEVEL=   65 ] [HOLD=150ms      ] [RELEASE=  5ms   ] [MIDI TRG=  OFF  ]
+21 [PITCH CHANGE A  ] [PITCH=    0     ] [FINE=    0      ] [DELAY=0.1ms     ] [F.B GAIN=   0%  ] [BASE KEY=   C3  ]
+22 [PITCH CHANGE B  ] [1 PITCH=    0   ] [1 FINE=   +8    ] [1 DLY=0.1ms     ] [2 PITCH=    0   ] [2 FINE=   -8    ] [2 DLY=20.0ms    ]
+23 [PITCH CHANGE C  ] [L PITCH=    0   ] [L FINE=  +10    ] [L DLY=0.1ms     ] [R PITCH=    0   ] [R FINE=   -8    ] [R DLY=0.1ms     ]
+24 [PITCH CHANGE D  ] [PITCH=    0     ] [FINE=    0      ] [DELAY=0.1ms     ] [F.B GAIN=   0%  ] [BASE KEY=   C3  ]
+25 [FREEZE A        ] [REC MODE= AUTO  ] [TRG DLY= -5ms   ] [RECORD          ] [OVER DUB        ] [PLAY            ] [START=  0ms     ] [END=500ms       ] [INPUT TRG=  OFF ]
+26 [FREEZE B        ] [REC MODE=MANUAL ] [TRG DLY=-50ms   ] [RECORD          ] [OVER DUB        ] [PLAY            ] [PITCH=    0     ] [FINE=    0      ] [BASE KEY=   C3  ]
+27 [AUTO PAN        ] [PAN SPEED=0.7Hz ] [DIRECTION= L->R ] [DEPTH=  75%     ]
+28 [TRIGGERED PAN   ] [TRG LEVEL=   65 ] [TRG DLY=-10ms   ] [TRG MSK=1000ms  ] [ATTACK= 22ms    ] [PANNING=525ms   ] [RELEASE=840ms   ] [DIRECTION= L->R ] [L/R BALANCE=30% ] [MIDI TRG=  OFF  ]
+29 [DELAY VIBRATO   ] [TRG LEVEL=  100 ] [VIB DLY=400ms   ] [VIB RISE=1400ms ] [VIB FRQ=7.0Hz   ] [VIB DEPTH=  40% ] [MIDI TRG=   ON  ]
+30 [PARAMETRIC EQ   ] [HPF= THRU       ] [MID FRQ=500Hz   ] [MID GAIN=  0dB  ] [MID Q=  1.0     ] [HI FRQ=2.0kHz   ] [HI GAIN=  0dB   ] [HI Q=  1.0      ] [LPF= THRU       ] [DELAY=0.1ms     ]
+
+REV TIME +2 steps: [REV TIME= 2.8s  ]
+selected 2 blinking 1
+preview: [REV 2 ROOM      ] [================]
+preview after 2.6 s: [REV 2 ROOM      ] [========        ]
+after 5.2 s: number 1 blinking 0 [REV 1 HALL      ] [REV TIME= 2.8s  ]
+after RECALL: number 3 [REV 3 VOCAL     ] [REV TIME= 2.4s  ]
+store on ROM 2: [#1~#30 READ ONLY]
+store on 31: current 31 title [REV 1 HALL]
+memory 31 page 1: [REV TIME= 2.8s  ]
+state round trip: current 31 title [REV 1 HALL      ] rev_time 2.8
+
+=== UTILITY / footswitch / MIDI / lookahead ===
+UTILITY LED on, PARAMETER/BALANCE off            ok 
+page 1 EDIT TITLE                                ok [EDIT TITLE]
+title of ROM memory protected                    ok [#1~#30 READ ONLY]
+STORE/RECALL/MEMORY blocked in UTILITY           ok 
+UTILITY off after the 4 pages                    ok 
+BALANCE moves the cursor right                   ok 2
+PARAMETER moves the cursor left                  ok 1
+title edited                                     ok [REV 1 HALL] -> [RFV 1 HALL]
+title restored with value down                   ok [REV 1 HALL]
+MIDI CONTROL default                             ok [BANK:A  ch=OMNI]
+bank A OMNI: PGM 5 -> MEM 5                      ok 
+bank A channel 2                                 ok [BANK:A  ch= 2]
+only channel 2 accepted                          ok 
+bank B                                           ok [BANK:B  ch=OFF]
+MIDI PGM CHANGE page                             ok [PGM  1 = MEM 1]
+PGM 128 wraps to MEM 38                          ok [PGM128 = MEM38]
+MEMORY key changes the memory                    ok [PGM128 = MEM39]
+F.SW range default                               ok [RANGE  1 TO 30]
+range 5 TO 3 (reverse)                           ok [RANGE  5 TO  3]
+back to normal                                   ok 
+footswitch steps 5 4 3 5 (from 12)               ok 5 4 3 5 
+FOOT TRIGGER LED on                              ok 
+footswitch triggers (no memory change)           ok 
+STORE on ROM                                     ok [#1~#30 READ ONLY]
+BALANCE LED on BALANCE page                      ok 
+PARAMETER LED on parameter pages                 ok 
+INPUT 10 = +10 dB                                ok 
+latency program 18                               ok 4800
+latency program 19                               ok 4800
+latency program 28                               ok 4800
+latency program 1                                ok 0
+GATE: first 2 ms of the attack kept              ok -0.1 dB
+power-up: dry for 1 s, then the effect           ok 0.0000000 / 0.650
+export JSON                                      ok 
+import JSON restores memory 31                   ok [TEV 1 HALL] -> [REV 1 HALL]
+utility settings in the project state            ok 
+
+=== v0.7 lists and migration ===
+1/6-octave lists: HPF 32, LPF 23, MID 23, HI 21  ok 
+PEQ LPF reaches 11 kHz                           ok 
+old list index -> same frequency                 ok 
+v0.6 memory migrated                             ok 14
+v0.6 project state migrated                      ok 14
+REV TIME steps of the unit                       ok 
+RELEASE steps of the unit                        ok 
+envelope times (TRG MSK, ATTACK, DECAY, RELEASE, PANNING, VIB RISE) on the table of the unit ok 
+HOLD / VIB DLY steps of 1 ms up to 30000         ok 
+FREEZE TRG DLY / START / END steps of 1 ms       ok 
+PITCH B 1 DLY up to 391.0 ms                     ok 
+
+=== ROM mode (spx90_v12.bin) ===
+short file refused                               ok NOT A 32 KB ROM
+32 KB without version string refused             ok NOT AN SPX90 ROM
+SPX90 V1.2 ROM accepted                          ok ROM V1.2 OK
+status shows the version                         ok ROM mode: YAMAHA V1.2 SPX90 8607
+first boot: memory 1                             ok REV 1  HALL | BALANCE = 100 %
+memory 31 = factory REV 1 after initialize       ok REV 1  HALL
+memory 30 title from the ROM                     ok PARAMETRIC EQ.
+latency reported                                 ok 27
+host program 30 recalled                         ok PARAMETRIC EQ. | HPF   =  THRU
+PEQ flat: unity gain (+-1 dB)                    ok -0.08 dB
+impulse after the reported latency + PEQ DLY     ok 32 vs 27
+MEMORY up only selects (no recall yet)           ok 30
+RECALL loads the selected memory (32)            ok REV 2  ROOM | REV TIME= 1.5s
+MIDI program change 5                            ok EARLY REF. 1 | TYPE =  HALL
+program changes without clicks                   ok max step 0.0298
+BYPASS key: line + LED                           ok REV 1  HALL | REV TIME= 2.6s
+host BYPASS follows the firmware                 ok 
+bypass = dry signal                              ok 1.000
+host BYPASS off presses the key once             ok 
+FOOT TRIGGER key: LED on                         ok 
+FOOT TRIGGER key: LED off                        ok 
+foot switch: next memory                         ok 1 -> 2
+STORE into memory 31                             ok DELAY L,R / DELAY L,R | Lch F.B =  + 1 %
+state round trip: memories, normal boot          ok DELAY L,R | Lch F.B =  + 1 %
+state round trip: same program                   ok 31 / 31
+POWER off: dry, machine stopped                  ok 
+POWER on: firmware boots (logo)                  ok DELAY L,R | Lch F.B =  + 1 %
+memories kept across POWER off/on                ok 
+30 programs at 44.1 kHz                          ok 0 bad
+30 programs at 96.0 kHz                          ok 0 bad
+30 programs at 48.0 kHz                          ok 0 bad
+ROM removed: built-in engine                     ok 
+
+=== A/B bench: built-in engine (B) vs ROM mode (A), 31.25 kHz ===
+A/B REV 1 HALL: level                              ok B-A -0.0 / +0.1 dB
+A/B REV 1 HALL: RT60                               ok A 2.28 s B 2.34 s
+A/B REV 1 HALL: RT60 per octave                    ok worst 4 %
+A/B REV 1 HALL: first arrival                      ok A 30.0 B 30.0 ms
+A/B REV 1 HALL: response                           ok rms 1.5 dB
+A/B REV 2 ROOM: level                              ok B-A -0.0 / -0.2 dB
+A/B REV 2 ROOM: RT60                               ok A 1.32 s B 1.38 s
+A/B REV 2 ROOM: RT60 per octave                    ok worst 6 %
+A/B REV 2 ROOM: first arrival                      ok A 20.0 B 20.0 ms
+A/B REV 2 ROOM: response                           ok rms 1.1 dB
+A/B REV 3 VOCAL: level                             ok B-A +0.2 / +0.2 dB
+A/B REV 3 VOCAL: RT60                              ok A 2.08 s B 2.14 s
+A/B REV 3 VOCAL: RT60 per octave                   ok worst 3 %
+A/B REV 3 VOCAL: first arrival                     ok A 45.0 B 45.0 ms
+A/B REV 3 VOCAL: response                          ok rms 1.4 dB
+A/B REV 4 PLATE: level                             ok B-A -0.0 / +0.1 dB
+A/B REV 4 PLATE: RT60                              ok A 1.52 s B 1.59 s
+A/B REV 4 PLATE: RT60 per octave                   ok worst 9 %
+A/B REV 4 PLATE: first arrival                     ok A 10.0 B 10.0 ms
+A/B REV 4 PLATE: response                          ok rms 2.1 dB
+A/B EARLY REF. 1: level                            ok B-A -0.8 / -0.9 dB
+A/B EARLY REF. 1: first arrival                    ok A 10.0 B 10.0 ms
+A/B EARLY REF. 1: centre time                      ok A 41.2 B 39.8 ms
+A/B EARLY REF. 1: response (octaves)               ok rms 1.0 dB
+A/B EARLY REF. 2: level                            ok B-A -0.8 / -0.9 dB
+A/B EARLY REF. 2: first arrival                    ok A 10.0 B 10.0 ms
+A/B EARLY REF. 2: centre time                      ok A 75.5 B 73.4 ms
+A/B EARLY REF. 2: response (octaves)               ok rms 1.0 dB
+A/B GATE REVERB: level                             ok B-A -0.1 / -0.1 dB
+A/B GATE REVERB: first arrival                     ok A 20.1 B 20.1 ms
+A/B GATE REVERB: centre time                       ok A 106.5 B 101.7 ms
+A/B GATE REVERB: response (octaves)                ok rms 1.2 dB
+A/B REVERSE GATE: level                            ok B-A +0.0 / -0.6 dB
+A/B REVERSE GATE: first arrival                    ok A 25.1 B 25.1 ms
+A/B REVERSE GATE: centre time                      ok A 152.8 B 149.0 ms
+A/B REVERSE GATE: response (octaves)               ok rms 1.7 dB
+A/B DELAY L,R: level                               ok B-A +0.1 / +0.1 dB
+A/B DELAY L,R: taps                                ok worst 0.00 ms 0.0 dB
+A/B DELAY L,R: response                            ok rms 0.0 dB
+A/B DELAY FB 50/-50 HIGH 1.0: level                ok B-A +0.1 / +0.1 dB
+A/B DELAY FB 50/-50 HIGH 1.0: taps                 ok worst 0.00 ms 0.0 dB
+A/B DELAY FB 50/-50 HIGH 1.0: response             ok rms 0.0 dB
+A/B DELAY FB 70 HIGH 0.3 (saturates): level        ok B-A -0.3 / -0.3 dB
+A/B STEREO ECHO: level                             ok B-A +0.1 / +0.1 dB
+A/B STEREO ECHO: taps                              ok worst 0.00 ms 0.0 dB
+A/B STEREO ECHO: response                          ok rms 0.0 dB
+A/B PEQ flat: level                                ok B-A +0.1 / +0.1 dB
+A/B PEQ flat: sweep                                ok max 0.24 dB
+A/B PEQ MID +12 500 Q1 HI -9 4k Q2: level          ok B-A +0.1 / +0.1 dB
+A/B PEQ MID +12 500 Q1 HI -9 4k Q2: sweep          ok max 0.23 dB
+A/B PEQ HPF 125 LPF 4.0k: level                    ok B-A +0.1 / +0.1 dB
+A/B PEQ HPF 125 LPF 4.0k: sweep                    ok max 0.10 dB
+A/B FLANGE A: level                                ok B-A +0.0 / +0.0 dB
+A/B FLANGE A: averaged response                    ok rms 0.0 dB max 0.0
+A/B FLANGE A: sine envelope L                      ok depth A 6.1 B 6.0 dB, freq A 7.07 B 7.07 Hz
+A/B FLANGE A: sidebands L                          ok worst 0.2 dB
+A/B FLANGE A: sine envelope R                      ok depth A 6.1 B 6.0 dB, freq A 7.07 B 7.07 Hz
+A/B FLANGE A: sidebands R                          ok worst 0.2 dB
+A/B FLANGE A: voices L                             ok n A 3 B 3, centre 0.000 ms, depth 0 %, freq 0.0 %, phase 0 deg, gain 0.12 dB, AM 0.000 / 0 deg
+A/B FLANGE A: voices R                             ok n A 3 B 3, centre 0.000 ms, depth 0 %, freq 0.0 %, phase 0 deg, gain 0.12 dB, AM 0.000 / 0 deg
+A/B FLANGE B: level                                ok B-A +0.0 / +0.0 dB
+A/B FLANGE B: averaged response                    ok rms 0.0 dB max 0.0
+A/B FLANGE B: sine envelope L                      ok depth A 7.0 B 6.9 dB, freq A 1.79 B 1.79 Hz
+A/B FLANGE B: sidebands L                          ok worst 0.3 dB
+A/B FLANGE B: sine envelope R                      ok depth A 6.9 B 6.8 dB, freq A 1.79 B 1.79 Hz
+A/B FLANGE B: sidebands R                          ok worst 0.3 dB
+A/B FLANGE B: voices L                             ok n A 3 B 3, centre 0.000 ms, depth 0 %, freq 0.0 %, phase 0 deg, gain 0.13 dB, AM 0.000 / 0 deg
+A/B FLANGE B: voices R                             ok n A 3 B 3, centre 0.000 ms, depth 0 %, freq 0.0 %, phase 0 deg, gain 0.13 dB, AM 0.000 / 0 deg
+A/B CHORUS A: level                                ok B-A +0.0 / +0.0 dB
+A/B CHORUS A: averaged response                    ok rms 0.0 dB max 0.0
+A/B CHORUS A: sine envelope L                      ok depth A 14.8 B 14.8 dB, freq A 1.43 B 1.43 Hz
+A/B CHORUS A: sidebands L                          ok worst 0.0 dB
+A/B CHORUS A: sine envelope R                      ok depth A 14.7 B 14.7 dB, freq A 2.15 B 2.15 Hz
+A/B CHORUS A: sidebands R                          ok worst 0.0 dB
+A/B CHORUS B: level                                ok B-A +0.0 / +0.0 dB
+A/B CHORUS B: averaged response                    ok rms 0.0 dB max 0.0
+A/B CHORUS B: sine envelope L                      ok depth A 21.2 B 21.2 dB, freq A 4.53 B 4.53 Hz
+A/B CHORUS B: sidebands L                          ok worst 0.0 dB
+A/B CHORUS B: sine envelope R                      ok depth A 23.9 B 23.9 dB, freq A 1.13 B 1.13 Hz
+A/B CHORUS B: sidebands R                          ok worst 0.0 dB
+A/B CHORUS B: voices L                             ok n A 2 B 2, centre 0.000 ms, depth 0 %, freq 0.0 %, phase 0 deg, gain 0.01 dB, AM 0.000 / 0 deg
+A/B CHORUS B: voices R                             ok n A 2 B 2, centre 0.000 ms, depth 0 %, freq 0.0 %, phase 0 deg, gain 0.01 dB, AM 0.000 / 0 deg
+A/B PHASING: level                                 ok B-A +0.0 / +0.0 dB
+A/B PHASING: averaged response                     ok rms 0.0 dB max 0.0
+A/B PHASING: sine envelope L                       ok depth A 25.7 B 25.8 dB, freq A 8.34 B 8.34 Hz
+A/B PHASING: sidebands L                           ok worst 0.0 dB
+A/B PHASING: sine envelope R                       ok depth A 25.6 B 25.6 dB, freq A 8.34 B 8.34 Hz
+A/B PHASING: sidebands R                           ok worst 0.0 dB
+A/B TREMOLO: level                                 ok B-A +0.0 / +0.0 dB
+A/B TREMOLO: averaged response                     ok rms 0.0 dB max 0.0
+A/B TREMOLO: sine envelope L                       ok depth A 19.0 B 19.1 dB, freq A 3.98 B 3.98 Hz
+A/B TREMOLO: sidebands L                           ok worst 0.0 dB
+A/B TREMOLO: sine envelope R                       ok depth A 17.8 B 17.8 dB, freq A 11.39 B 11.39 Hz
+A/B TREMOLO: sidebands R                           ok worst 0.0 dB
+A/B SYMPHONIC: level                               ok B-A +0.0 / -0.0 dB
+A/B SYMPHONIC: averaged response                   ok rms 0.0 dB max 0.0
+A/B SYMPHONIC: sine envelope L                     ok depth A 25.0 B 25.0 dB, freq A 10.88 B 10.88 Hz
+A/B SYMPHONIC: sidebands L                         ok worst 0.0 dB
+A/B SYMPHONIC: sine envelope R                     ok depth A 26.8 B 26.8 dB, freq A 12.24 B 12.24 Hz
+A/B SYMPHONIC: sidebands R                         ok worst 0.0 dB
+A/B AUTO PAN: level                                ok B-A +0.0 / +0.0 dB
+A/B AUTO PAN: averaged response                    ok rms 0.0 dB max 0.0
+A/B AUTO PAN: sine envelope L                      ok depth A 16.4 B 16.4 dB, freq A 0.66 B 0.66 Hz
+A/B AUTO PAN: sidebands L                          ok worst 0.0 dB
+A/B AUTO PAN: sine envelope R                      ok depth A 16.4 B 16.4 dB, freq A 0.66 B 0.66 Hz
+A/B AUTO PAN: sidebands R                          ok worst 0.0 dB
+A/B AUTO PAN: voices L                             ok n A 1 B 1, centre 0.000 ms, depth 0 %, freq 0.0 %, phase 0 deg, gain 0.01 dB, AM 0.000 / 0 deg
+A/B AUTO PAN: voices R                             ok n A 1 B 1, centre 0.000 ms, depth 0 %, freq 0.0 %, phase 0 deg, gain 0.01 dB, AM 0.000 / 0 deg
+A/B DELAY VIBRATO RISE 5: level                    ok B-A +0.0 / +0.0 dB
+A/B DELAY VIBRATO RISE 5: averaged response        ok rms 0.0 dB max 0.0
+A/B DELAY VIBRATO RISE 5: sine envelope L          ok depth A 0.5 B 0.5 dB, freq A 39.55 B 39.55 Hz
+A/B DELAY VIBRATO RISE 5: sidebands L              ok worst 0.0 dB
+A/B DELAY VIBRATO RISE 5: sine envelope R          ok depth A 0.5 B 0.5 dB, freq A 39.55 B 39.55 Hz
+A/B DELAY VIBRATO RISE 5: sidebands R              ok worst 0.0 dB
+A/B DELAY VIBRATO RISE 5: voices L                 ok n A 1 B 1, centre 0.000 ms, depth 0 %, freq 0.0 %, phase 0 deg, gain 0.00 dB, AM 0.001 / 0 deg
+A/B DELAY VIBRATO RISE 5: voices R                 ok n A 1 B 1, centre 0.000 ms, depth 0 %, freq 0.0 %, phase 0 deg, gain 0.00 dB, AM 0.001 / 0 deg
+A/B GATE: gain envelope L                          ok rest 0.00/0.00 peak 0.98/0.99 up50 -7/-7 down50 228/228 down10 230/230 ms
+A/B GATE: gain envelope R                          ok rest 0.00/0.00 peak 0.98/0.99 up50 -7/-7 down50 228/228 down10 230/230 ms
+A/B COMPRESSOR: gain envelope L                    ok rest 0.98/0.99 peak 0.01/0.01 up50 -17/-17 down50 282/285 down10 492/495 ms
+A/B COMPRESSOR: gain envelope R                    ok rest 0.98/0.99 peak 0.01/0.01 up50 -17/-17 down50 282/285 down10 492/495 ms
+A/B TRIGGERED PAN: gain envelope L                 ok rest 0.00/0.00 peak 0.59/0.59 up50 -2/-2 down50 272/272 down10 482/482 ms
+A/B TRIGGERED PAN: gain envelope R                 ok rest 0.00/0.00 peak 0.98/0.99 up50 250/250 down50 933/933 down10 1269/1268 ms
+A/B PITCH A +7: level                              ok B-A +0.1 / +0.1 dB
+A/B PITCH A +7: arrival                            ok A 1.5 / 1.5 B 1.5 / 1.5 ms
+A/B PITCH A +7: tones L                            ok 1 tones, freq 0.00 %, level 0.1 dB
+A/B PITCH A +7: spurious L                         ok A -120.0 B -120.0 dB
+A/B PITCH A +7: tones R                            ok 1 tones, freq 0.00 %, level 0.1 dB
+A/B PITCH A +7: spurious R                         ok A -120.0 B -120.0 dB
+A/B PITCH B +4 / -5: level                         ok B-A +0.1 / +0.1 dB
+A/B PITCH B +4 / -5: arrival                       ok A 5.1 / 5.1 B 5.1 / 5.1 ms
+A/B PITCH B +4 / -5: tones L                       ok 2 tones, freq 0.00 %, level 0.1 dB
+A/B PITCH B +4 / -5: spurious L                    ok A -57.7 B -58.6 dB
+A/B PITCH B +4 / -5: tones R                       ok 2 tones, freq 0.00 %, level 0.1 dB
+A/B PITCH B +4 / -5: spurious R                    ok A -57.7 B -58.6 dB
+A/B PITCH C +12 / -12: level                       ok B-A +0.2 / +0.1 dB
+A/B PITCH C +12 / -12: arrival                     ok A 1.5 / 6.7 B 1.5 / 6.7 ms
+A/B PITCH C +12 / -12: tones L                     ok 1 tones, freq 0.00 %, level 0.1 dB
+A/B PITCH C +12 / -12: spurious L                  ok A -120.0 B -120.0 dB
+A/B PITCH C +12 / -12: tones R                     ok 1 tones, freq 0.00 %, level 0.1 dB
+A/B PITCH C +12 / -12: spurious R                  ok A -66.5 B -64.2 dB
+A/B PITCH D +7: level                              ok B-A +0.2 / +0.2 dB
+A/B PITCH D +7: arrival (DLY)                      ok A 13.8 B 1.5 ms (window of the ROM taps)
+A/B PITCH D +7: main tone L                        ok A 658.9 Hz -3.1 dB, B 658.9 Hz -2.0 dB
+A/B PITCH D +7: main tone R                        ok A 658.9 Hz -3.1 dB, B 658.9 Hz -2.0 dB
+A/B REVERB & GATE (HOLD 30 s): level               ok B-A +0.0 / +0.2 dB
+A/B REVERB & GATE (HOLD 30 s): RT60                ok A 1.66 s B 1.73 s
+A/B REVERB & GATE (HOLD 30 s): RT60 per octave     ok worst 13 %
+A/B REVERB & GATE (HOLD 30 s): first arrival       ok A 10.0 B 10.0 ms
+A/B REVERB & GATE (HOLD 30 s): response            ok rms 1.6 dB
+A/B R&G factory (gate time): gate time             ok A 154.2 B 155.7 ms
+A/B bench: 150 checks, 0 outside tolerance
+
+failures: 0
