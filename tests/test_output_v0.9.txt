@@ -267,7 +267,8 @@ latency program 18                               ok 4800
 latency program 19                               ok 4800
 latency program 28                               ok 4800
 latency program 1                                ok 0
-GATE: first 2 ms of the attack kept              ok -0.1 dB
+GATE: first 2 ms of the attack kept (late as on the unit) ok -0.1 dB
+GATE: no wet signal before the unit's delay      ok 0
 power-up: dry for 1 s, then the effect           ok 0.0000000 / 0.650
 export JSON                                      ok 
 import JSON restores memory 31                   ok [TEV 1 HALL] -> [REV 1 HALL]

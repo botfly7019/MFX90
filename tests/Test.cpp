@@ -446,9 +446,15 @@ static int utilityChecks()
             for (int i = 0; i < 512; ++i) out.push_back (buf.getSample (0, i));
         }
         double ei = 0, eo = 0;
-        for (int t = 5000; t < 5000 + 96; ++t) { ei += (double) in[(size_t) t] * in[(size_t) t]; eo += (double) out[(size_t) t + 4800] * out[(size_t) t + 4800]; }
+        // v0.9: the wet signal comes as late as on the unit: 131 + |TRG DLY| * 31.25 samples at
+        // 31.25 kHz after the latency (factory TRG DLY -7 ms: 349 -> 536 samples at 48 kHz)
+        const int late = 4800 + (int) std::lround ((131.0 + std::floor (7.0 * 31.25)) * 48000.0 / 31250.0);
+        for (int t = 5000; t < 5000 + 96; ++t) { ei += (double) in[(size_t) t] * in[(size_t) t]; eo += (double) out[(size_t) t + late] * out[(size_t) t + late]; }
         const double db = 10.0 * std::log10 ((eo + 1e-12) / ei);
-        f += check (db > -3.0, "GATE: first 2 ms of the attack kept", juce::String (db, 1) + " dB");
+        f += check (db > -3.0, "GATE: first 2 ms of the attack kept (late as on the unit)", juce::String (db, 1) + " dB");
+        double eEarly = 0;
+        for (int t = 5000; t < 5000 + 400; ++t) eEarly += (double) out[(size_t) t + 4800] * out[(size_t) t + 4800];
+        f += check (eEarly < 1e-9, "GATE: no wet signal before the unit's delay", juce::String (eEarly));
     }
 
     // power-up: dry for about 1 s

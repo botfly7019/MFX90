@@ -215,9 +215,10 @@ of difference (the same waveform), GATE -25 dB, COMPRESSOR -17, DELAY VIBRATO
 band on average (different structure, the waveform differs); PITCH D differs
 (known). Found and fixed with it: PITCH CHANGE C L FINE is +8 (was +10), the
 dry part of BALANCE in VINTAGE, the base delay of the pitch shifters (DLY + 1).
-With the ROM, the wet signal of B in GATE / COMPRESSOR / TRIGGERED PAN is
-delayed as on the unit (4.1 ms + |TRG DLY| when negative); without the ROM the
-built-in engine keeps compensating it with its lookahead (reported latency).
+GATE / COMPRESSOR / TRIGGERED PAN: the wet signal comes as late as on the
+unit (4.1 ms + |TRG DLY| when negative), against the dry signal and the host
+timeline, with or without the ROM; the fixed lookahead of the built-in engine
+stays in the reported latency.
 
 ## Next stages
 

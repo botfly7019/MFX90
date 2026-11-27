@@ -437,19 +437,22 @@ void MFX90Processor::processBlock (juce::AudioBuffer<float>& buffer, juce::MidiB
     balanceSm.setTargetValue ((romOn ? balanceB : pBalance->load()) / 100.0f);
     outputSm.setTargetValue ((romOn ? outputB : pOutput->load()) / 100.0f);
     const bool listenB = romOn && pAbEngine->load() > 0.5f;
-    // A/B listening: the triggered programs of the unit delay their audio by the 4.1 ms base of
-    // block 2 plus |TRG DLY| when it is negative (that is how the trigger comes "early"); the
-    // built-in engine compensates this delay with its lookahead (reported latency), so next to
-    // the ROM mode its wet signal is delayed by the same amount to stay in time with A
+    // Triggered programs (GATE, COMPRESSOR, TRIGGERED PAN): the unit delays their audio by the
+    // 4.1 ms base of block 2 (+ 3 samples) plus |TRG DLY| when it is negative (that is how the
+    // trigger comes "early"). The built-in engine sees the input early through its fixed
+    // lookahead (part of the reported latency); its wet signal is then delayed by the unit's
+    // amount, so it comes as late as on the unit, against the dry signal and the host timeline
+    // (v0.9, user decision: with or without the ROM). The reported latency does not change.
     int unitDelayB = 0;
-    if (romOn)
     {
+        const int prog = romOn ? programB : baseProgram.load();
+        const float* v = romOn ? valuesB : values;
         int tdly = INT_MIN;
-        switch (programDef (programB).algo)
+        switch (programDef (juce::jlimit (1, 30, prog)).algo)
         {
-            case Algo::Gate:   tdly = juce::roundToInt (valuesB[gt_tdly]); break;
-            case Algo::Comp:   tdly = juce::roundToInt (valuesB[cp_tdly]); break;
-            case Algo::TrigPan: tdly = juce::roundToInt (valuesB[tp_tdly]); break;
+            case Algo::Gate:    tdly = juce::roundToInt (v[gt_tdly]); break;
+            case Algo::Comp:    tdly = juce::roundToInt (v[cp_tdly]); break;
+            case Algo::TrigPan: tdly = juce::roundToInt (v[tp_tdly]); break;
             default: break;
         }
         if (tdly != INT_MIN)
@@ -516,9 +519,13 @@ void MFX90Processor::processBlock (juce::AudioBuffer<float>& buffer, juce::MidiB
         }
         else
         {
-            // dry signal: the input in stereo (with INPUT gain), aligned with the wet path
-            l = (dryL * (1.0f - b) + wetL[(size_t) i] * b) * o;
-            r = (dryR * (1.0f - b) + wetR[(size_t) i] * b) * o;
+            // dry signal: the input in stereo (with INPUT gain), aligned with the wet path; the
+            // wet signal of the triggered programs comes later as on the unit (unitDelayB)
+            ringBL[(size_t) dlyW] = wetL[(size_t) i];
+            ringBR[(size_t) dlyW] = wetR[(size_t) i];
+            const int rw = (dlyW - unitDelayB) & dlyMask;
+            l = (dryL * (1.0f - b) + ringBL[(size_t) rw] * b) * o;
+            r = (dryR * (1.0f - b) + ringBR[(size_t) rw] * b) * o;
         }
 
         bypassMix = bypassOn ? juce::jmin (1.0f, bypassMix + bypassStep) : juce::jmax (0.0f, bypassMix - bypassStep);

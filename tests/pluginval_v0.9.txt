@@ -1,5 +1,5 @@
 Started validating: /home/claude/mfx90/build/MFX90_artefacts/Release/VST3/MFX90.vst3
-Random seed: 0x54fbdf5
+Random seed: 0x4584e4a
 Validation started
 Strictness level: 10
 -----------------------------------------------------------------
