@@ -2,6 +2,10 @@ cmake_minimum_required(VERSION 3.25)
 project(MFX90 VERSION 0.9.0)
 set(MFX90_VERSION_TEXT "v0.9 beta")
 
+# Windows: static MSVC runtime, so the plugin needs no Visual C++ Redistributable on the
+# testers' PCs (v0.9)
+set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
+
 # JUCE 8 (to build offline: -DFETCHCONTENT_SOURCE_DIR_JUCE=<path to JUCE>)
 include(FetchContent)
 FetchContent_Declare(

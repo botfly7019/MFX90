@@ -1,0 +1,37 @@
+name: Impressioni d'ascolto / Listening feedback
+description: Differenze di suono, confronto A/B, preset / Sound differences, A/B comparison, presets
+labels: [ascolto]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Versione di MFX90 / MFX90 version
+      placeholder: v0.9.0-beta.1
+    validations:
+      required: true
+  - type: input
+    id: program
+    attributes:
+      label: Programmi ascoltati / Programs listened to
+      placeholder: 1 REV 1 HALL, 15 SYMPHONIC, ...
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Modalita' / Mode
+      options:
+        - "motore interno / built-in engine (VINTAGE)"
+        - "motore interno / built-in engine (HI-FI)"
+        - "ROM MODE, confronto A/B / A/B comparison"
+  - type: textarea
+    id: notes
+    attributes:
+      label: Cosa hai sentito / What you heard
+      description: Puoi incollare le righe compilate della scheda d'ascolto / You can paste the filled-in lines of the listening sheet
+    validations:
+      required: true
+  - type: input
+    id: monitoring
+    attributes:
+      label: Cuffie o monitor / Headphones or monitors

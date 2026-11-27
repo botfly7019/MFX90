@@ -1,0 +1,67 @@
+name: Segnalazione / Bug report
+description: Un problema, un crash, un comportamento inatteso / A problem, a crash, unexpected behaviour
+labels: [beta]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Versione di MFX90 / MFX90 version
+      placeholder: v0.9.0-beta.1
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Sistema operativo / Operating system
+      placeholder: Windows 11, Ubuntu 24.04, ...
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: Host e versione (o standalone) / Host and version (or standalone)
+      placeholder: Reaper 7.2, Ardour 8, standalone, ...
+    validations:
+      required: true
+  - type: input
+    id: audio
+    attributes:
+      label: Scheda audio, driver, frequenza, buffer / Audio interface, driver, sample rate, buffer
+      placeholder: Focusrite ASIO, 48 kHz, 256
+  - type: dropdown
+    id: rom
+    attributes:
+      label: ROM MODE
+      options:
+        - "no"
+        - "si' / yes"
+  - type: input
+    id: program
+    attributes:
+      label: Programma o memoria / Program or memory
+      placeholder: 11 CHORUS A, memoria 35, ...
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passi per ripetere il problema / Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Cosa ti aspettavi e cosa e' successo / Expected and actual behaviour
+    validations:
+      required: true
+  - type: dropdown
+    id: repeat
+    attributes:
+      label: Si ripete? / Does it happen again?
+      options:
+        - "sempre / always"
+        - "a volte / sometimes"
+        - "una volta sola / only once"
+  - type: textarea
+    id: files
+    attributes:
+      label: Allegati / Attachments
+      description: Schermate, brevi file audio, log del crash (trascinali qui) / Screenshots, short audio files, crash logs (drag them here)

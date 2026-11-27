@@ -11,6 +11,10 @@ the other programs (modulation, pitch, gate, compressor, pan, vibrato) and
 corrects the envelope model of the ROM mode; v0.9 (first beta) adds the A/B
 listening switch between the two engines and the settings window.
 
+
+Downloads: GitHub **Releases** (one zip per system; betas are marked as pre-release).
+Testers: `docs/GUIDA_TESTER.md` (Italian). Maintainer: `docs/RILASCIO.md`.
+
 ## Two engines
 
 - **Built-in engine** (default): the effects are written from scratch in
