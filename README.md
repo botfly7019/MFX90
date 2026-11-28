@@ -224,6 +224,18 @@ unit (4.1 ms + |TRG DLY| when negative), against the dry signal and the host
 timeline, with or without the ROM; the fixed lookahead of the built-in engine
 stays in the reported latency.
 
+## v0.9: CPU use
+
+The editor repainted the whole window 30 times per second, rescaling the 2x / 4x
+background each time (about 4 ms per frame at 1x, 15 ms at 2x in software
+rendering: up to 45 % of one core with a HiDPI scale, more in a VM without a
+GPU). Now the static layer is rendered once at the physical pixel scale and
+the timer repaints only the regions that changed (meter, LEDs, digits, LCD,
+knob): full frame 0.3 ms at 1x, 1.2 ms at 2x, nothing when nothing changes
+(`EDITOR_BENCH=1 MFX90Test`). Audio cost (`CPU_BENCH=1 [MFX90_TEST_ROM=...]
+MFX90Test`, % of one core at 48 kHz): built-in engine 0.1-1 %, ROM mode about
+3 % (firmware emulation plus engine B for the A/B switch).
+
 ## Next stages
 
 - 0.9 beta (this version): A/B listening with the sheet, tests in Carla and

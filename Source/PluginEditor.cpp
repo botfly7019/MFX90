@@ -49,6 +49,7 @@ MFX90Editor::MFX90Editor (MFX90Processor& p)
     lastPower = powerOn();
     setResizable (false, false);                 // fixed size window
     setSize ((int) Layout::W, (int) Layout::H);
+    setOpaque (true);   // the background covers the whole window
 
     settings = std::make_unique<SettingsPanel> (proc);
     settings->onLoadRom = [this] { chooseRomFile(); };
@@ -81,28 +82,46 @@ void MFX90Editor::setParam (const char* id, float value)
 bool MFX90Editor::powerOn() const { return param (gid::power) > 0.5f; }
 
 // ------------------------------------------------------------------ painting
-void MFX90Editor::paint (juce::Graphics& g)
+void MFX90Editor::paintStatic (juce::Graphics& g, bool on)
 {
-    const float s = scale();
-    g.addTransform (juce::AffineTransform::scale (s));
-    g.setImageResamplingQuality (juce::Graphics::highResamplingQuality);
     const juce::Rectangle<float> all (0.0f, 0.0f, Layout::W, Layout::H);
-    const bool on = powerOn();
     // switched off: key labels, arrows, lines and jack rings grey; on: white
-    const bool hiRes = s * (float) g.getInternalContext().getPhysicalPixelScaleFactor() > 1.0f;
+    const bool hiRes = staticScale > 1.0f;
     g.drawImage (on ? (hiRes ? bg4 : bg2) : (hiRes ? bgOff4 : bgOff2), all, juce::RectanglePlacement::stretchToFit);
-
     g.drawImage (on ? powerOnImg : powerOffImg, Layout::key_power, juce::RectanglePlacement::centred);
-
-    // v0.9: rack slots darker, settings gear, ROM LED (lit while the ROM mode is heard)
+    // v0.9: rack slots darker, ROM label and the dark body of the ROM LED
     g.setColour (slotFill);
     for (const auto& r : slots) g.fillRoundedRectangle (r.expanded (0.6f), r.getHeight() * 0.5f + 0.6f);
-    drawGear (g, gearRect, on);
     g.setColour (on ? juce::Colours::white : juce::Colour (0xff8c8c8c));
     g.setFont (juce::FontOptions (13.0f));
     g.drawText ("ROM", romLabelRect, juce::Justification::centredLeft);
     g.setColour (meterOff.darker (0.6f));
     g.fillRect (romLedRect);
+}
+
+void MFX90Editor::paint (juce::Graphics& g)
+{
+    const float s = scale();
+    const bool on = powerOn();
+    // static layer at the physical pixel scale: rebuilt only when the scale or POWER changes
+    const float k = s * (float) g.getInternalContext().getPhysicalPixelScaleFactor();
+    if (! staticLayer.isValid() || std::abs (k - staticScale) > 0.001f || on != staticOn)
+    {
+        staticScale = k;
+        staticOn = on;
+        staticLayer = juce::Image (juce::Image::RGB, juce::jmax (1, juce::roundToInt (Layout::W * k)),
+                                   juce::jmax (1, juce::roundToInt (Layout::H * k)), false);
+        juce::Graphics sg (staticLayer);
+        sg.addTransform (juce::AffineTransform::scale (k));
+        sg.setImageResamplingQuality (juce::Graphics::highResamplingQuality);
+        paintStatic (sg, on);
+    }
+    g.addTransform (juce::AffineTransform::scale (s));
+    g.setImageResamplingQuality (juce::Graphics::lowResamplingQuality);
+    g.drawImageTransformed (staticLayer, juce::AffineTransform::scale (1.0f / k), false);
+    g.setImageResamplingQuality (juce::Graphics::highResamplingQuality);
+
+    drawGear (g, gearRect, on);
     drawLed (g, romLedRect, on && romMode() && proc.rom.snapshotRunning() && ! proc.listeningToB());
 
     // INPUT knob: sprite pointing up = 5, angle = -150 + 30 * value
@@ -486,7 +505,63 @@ void MFX90Editor::timerCallback()
     const float db = juce::Decibels::gainToDecibels (peak, -100.0f);
     meterDb = juce::jmax (db, meterDb - 133.0f / 30.0f);   // about 300 ms release over 40 dB
     repeatStep();
-    repaint();
+
+    // repaint only what changed (a full frame costs about 4 ms at 1x and 15 ms at 2x in software)
+    const auto now = currentState();
+    if (! shown.valid || now.on != shown.on || now.rom != shown.rom || now.powerUp != shown.powerUp)
+        repaint();
+    else
+    {
+        if (now.meter != shown.meter) repaintArea (meterSeg (0).getUnion (meterSeg (meterSegs - 1)));
+        if (now.leds != shown.leds)
+            for (const auto& r : { Layout::led_parameter, Layout::led_balance, Layout::led_utility,
+                                   Layout::led_foot_trigger, Layout::led_bypass, romLedRect })
+                repaintArea (r);
+        if (now.digits != shown.digits) repaintArea (Layout::seg_display);
+        if (now.lcd != shown.lcd) repaintArea (Layout::lcd_window);
+        if (now.knob != shown.knob) repaintArea (Layout::knob_input);
+    }
+    shown = now;
+}
+
+void MFX90Editor::repaintArea (juce::Rectangle<float> r)
+{
+    repaint ((r * scale()).expanded (6.0f).getSmallestIntegerContainer());
+}
+
+MFX90Editor::Shown MFX90Editor::currentState() const
+{
+    Shown st;
+    st.valid = true;
+    st.on = powerOn();
+    st.rom = romMode();
+    st.powerUp = ! st.rom && juce::Time::getMillisecondCounter() < powerUpUntil;
+    st.knob = param (gid::input);
+    int lit = 0;
+    for (int i = 0; i < meterSegs; ++i) if (meterDb >= meterDbs[i]) ++lit;
+    st.meter = st.on ? lit : -2;
+    int leds = 0;
+    if (st.rom)
+    {
+        auto& rom = proc.rom;
+        const bool run = rom.snapshotRunning();
+        leds = run ? rom.leds() : 0;
+        st.digits = run ? (rom.segTens() << 8 | rom.segUnits()) : -3;
+        if (run) st.lcd = rom.lcdLine (0) + "|" + rom.lcdLine (1);
+    }
+    else
+    {
+        leds = (panel.parameterLed() ? 1 : 0) | (panel.balanceLed() ? 2 : 0) | (panel.utilityLed() ? 4 : 0)
+             | (panel.footTriggerLed() ? 8 : 0) | (param (gid::bypass) > 0.5f ? 16 : 0);
+        const bool blinkOff = panel.displayBlinking() && ((juce::Time::getMillisecondCounter() / 300) % 2) == 1;
+        st.digits = blinkOff ? -1 : panel.displayNumber();
+        const int cur = panel.titleCursor();
+        st.lcd = panel.lcdLine (0) + "|" + panel.lcdLine (1) + "|" + juce::String (cur)
+               + (cur >= 0 && (juce::Time::getMillisecondCounter() / 400) % 2 == 0 ? "c" : "");
+    }
+    if (st.on && st.rom && proc.rom.snapshotRunning() && ! proc.listeningToB()) leds |= 32;   // ROM LED
+    st.leds = leds;
+    return st;
 }
 
 void MFX90Editor::showSettings()

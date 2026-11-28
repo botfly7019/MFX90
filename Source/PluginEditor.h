@@ -63,6 +63,23 @@ private:
     bool lastPower = true;
     juce::uint32 powerUpUntil = 0;
     int ticks = 0;                       // timer ticks since opening
+
+    // v0.9: drawing cost. The static layer (background, POWER key, slots, labels) is rendered
+    // once at the physical pixel scale and then only copied; the timer repaints only the
+    // regions whose content changed (meter, LEDs, digits, LCD, knob).
+    juce::Image staticLayer;
+    float staticScale = 0.0f;
+    bool staticOn = true;
+    void paintStatic (juce::Graphics& g, bool on);
+    void repaintArea (juce::Rectangle<float> r);
+    struct Shown
+    {
+        bool valid = false, on = true, rom = false, powerUp = false;
+        int meter = -1, leds = -1, digits = -1;
+        float knob = -1.0f;
+        juce::String lcd;
+    } shown;
+    Shown currentState() const;
     int romHeld = -1;                    // ROM mode: matrix key held by the mouse
 
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (MFX90Editor)

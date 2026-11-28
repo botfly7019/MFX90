@@ -996,6 +996,81 @@ static int pluginAbReport (const juce::File& romFile, const juce::String& which,
     return 0;
 }
 
+// v0.9: cost of the editor painting (EDITOR_BENCH=1): full frames and the dynamic regions only
+static int editorBench()
+{
+    MFX90Processor p;
+    p.prepareToPlay (48000.0, 512);
+    std::unique_ptr<juce::AudioProcessorEditor> ed (p.createEditor());
+    ed->setSize (1211, 400);
+    for (float k : { 1.0f, 2.0f })
+    {
+        juce::Image img (juce::Image::ARGB, (int) (1211 * k), (int) (400 * k), true);
+        auto run = [&] (juce::Rectangle<int> clip, int n)
+        {
+            const double t0 = juce::Time::getMillisecondCounterHiRes();
+            for (int i = 0; i < n; ++i)
+            {
+                juce::Graphics g (img);
+                g.addTransform (juce::AffineTransform::scale (k));
+                g.reduceClipRegion (clip);
+                ed->paintEntireComponent (g, false);
+            }
+            return (juce::Time::getMillisecondCounterHiRes() - t0) / n;
+        };
+        run (ed->getLocalBounds(), 5);
+        std::printf ("scale %.0fx: full frame %.2f ms, meter only %.3f ms, LCD only %.3f ms\n", k,
+                     run (ed->getLocalBounds(), 60), run ({ 612, 62, 34, 92 }, 200), run ({ 814, 82, 258, 49 }, 200));
+    }
+    return 0;
+}
+
+// v0.9: audio processing cost per program (CPU_BENCH=1 [MFX90_TEST_ROM=rom]): percent of one core
+// at 48 kHz, block 256, white noise, VINTAGE and HI-FI (ROM mode: the firmware program)
+static int cpuBench (const juce::File& romFile)
+{
+    const double sr = 48000.0;
+    const int block = 256, seconds = 6;
+    auto bench = [&] (bool vintage, bool rom, int prog)
+    {
+        RomRig rig (sr);
+        rig.block = block;
+        rig.p.prepareToPlay (sr, block);
+        rig.buf.setSize (2, block);
+        juce::String msg;
+        if (rom) rig.p.loadRom (romFile, false, msg);
+        setP (rig.p, gid::power, 1.0f);
+        setP (rig.p, gid::vintage, vintage ? 1.0f : 0.0f);
+        rig.runFor (rom ? 3.0 : 0.3);
+        rig.p.setCurrentProgram (prog - 1);
+        rig.runFor (rom ? 1.0 : 0.3);
+        juce::Random rnd (7);
+        const int n = (int) (seconds * sr / block);
+        const double t0 = juce::Time::getMillisecondCounterHiRes();
+        for (int b = 0; b < n; ++b)
+        {
+            for (int i = 0; i < block; ++i)
+            {
+                const float x = 0.1f * (rnd.nextFloat() * 2.0f - 1.0f);
+                rig.buf.setSample (0, i, x); rig.buf.setSample (1, i, x);
+            }
+            rig.p.processBlock (rig.buf, rig.midi);
+        }
+        return 100.0 * (juce::Time::getMillisecondCounterHiRes() - t0) / (1000.0 * seconds);
+    };
+    std::printf ("\nAudio cost, %% of one core (48 kHz, block 256)\nprog name              VINTAGE  HI-FI%s\n",
+                 romFile.existsAsFile() ? "    ROM" : "");
+    for (int prog = 1; prog <= 30; ++prog)
+    {
+        const double v = bench (true, false, prog), h = bench (false, false, prog);
+        if (romFile.existsAsFile())
+            std::printf ("%2d   %-16s %6.1f %6.1f %6.1f\n", prog, programDef (prog).name.toRawUTF8(), v, h, bench (true, true, prog));
+        else
+            std::printf ("%2d   %-16s %6.1f %6.1f\n", prog, programDef (prog).name.toRawUTF8(), v, h);
+    }
+    return 0;
+}
+
 int main()
 {
     juce::ScopedJuceInitialiser_GUI init;
@@ -1010,6 +1085,8 @@ int main()
         romSnapshot (testRom, "/tmp/snap_rom_listenb.png", 11, false, false, true);
         return 0;
     }
+    if (std::getenv ("EDITOR_BENCH")) return editorBench();
+    if (std::getenv ("CPU_BENCH")) return cpuBench (testRom);
     if (std::getenv ("PLUGIN_AB"))
         return pluginAbReport (testRom, juce::String (std::getenv ("PLUGIN_AB")), std::getenv ("PLUGIN_AB_HIFI") != nullptr);
     if (std::getenv ("AB_GRID")) { const juce::String g (std::getenv ("AB_GRID")); if (g == "2") ab::tailCalibration (testRom); else if (g == "3") ab::erPatterns (testRom); else ab::grid (testRom); return 0; }
